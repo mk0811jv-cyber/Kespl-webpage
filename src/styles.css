@@ -1,0 +1,16 @@
+@import "tailwindcss" source("../");
+
+body {
+  margin: 0;
+  font-family: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #171614;
+  color: #fffaf0;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
